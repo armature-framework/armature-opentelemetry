@@ -11,7 +11,7 @@ OpenTelemetry integration for the Armature framework.
 - **Middleware** – drop-in `TelemetryMiddleware` for automatic instrumentation
 
 > The legacy Jaeger and Prometheus exporters were discontinued upstream for
-> OpenTelemetry 0.32. Export to an OpenTelemetry Collector via OTLP instead and
+> OpenTelemetry 0.33. Export to an OpenTelemetry Collector via OTLP instead and
 > let the Collector fan out to Jaeger/Prometheus backends.
 
 ## Cargo features
