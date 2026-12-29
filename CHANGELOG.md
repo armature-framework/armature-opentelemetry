@@ -9,6 +9,11 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+### Changed
+
+- **Breaking:** moves to OpenTelemetry 0.33 (was 0.32). This crate re-exports `opentelemetry` and `opentelemetry_sdk` types (`KeyValue`, `Tracer`, `SdkTracerProvider` and others), so an application that also depends on those crates directly must move to 0.33 with it.
+- The OTLP exporters retry failed exports by default: up to 3 retries with exponential backoff (new in `opentelemetry-otlp` 0.33).
+
 ## [0.8.0] - 2026-12-04
 
 ### Changed
